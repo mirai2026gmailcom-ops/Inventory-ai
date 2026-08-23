@@ -1,0 +1,82 @@
+Requirements
+
+1. Software Requirements
+
+- Python 3.10 or later
+- Exasol Personal
+- Ollama
+- Streamlit
+- Git
+- GitHub
+- SQL
+
+2. Python Libraries
+
+Install the required libraries using:
+
+pip install -r requirements.txt
+
+Required libraries:
+
+- pandas
+- numpy
+- scikit-learn
+- streamlit
+- requests
+
+3. AI Requirements
+
+- Ollama installed and running locally
+- A compatible local LLM model
+- Sufficient storage for the selected AI model
+
+4. Database Requirements
+
+- Exasol Personal installed and running
+- SQL access to Exasol
+- Required datasets loaded into Exasol
+- Ability to execute analytical SQL queries
+
+5. System Requirements
+
+Minimum
+
+- Operating System: Windows, Linux, or macOS
+- RAM: 8 GB
+- CPU: 4 cores
+- Storage: 10 GB free space
+- Internet connection for downloading software, dependencies, and AI models
+
+Recommended
+
+- RAM: 16 GB or more
+- CPU: 6–8 cores
+- SSD storage
+- Stable internet connection
+
+6. Knowledge Requirements
+
+Basic knowledge of:
+
+- Python programming
+- SQL
+- Data analysis
+- Machine learning concepts
+- Command-line usage
+
+7. Project Components
+
+The complete project uses:
+
+Python → Data Processing & AI
+
+SQL → Data Analysis
+
+Exasol → Analytical Database
+
+Ollama → Local LLM
+
+Streamlit → Dashboard
+
+GitHub → Source Code & Documentation
+Is it ok
